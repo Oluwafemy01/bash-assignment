@@ -1,0 +1,137 @@
+● snapd.service - Snap Daemon
+     Loaded: loaded (/lib/systemd/system/snapd.service; enabled; vendor preset: enabled)
+     Active: active (running) since Mon 2026-03-30 13:38:39 WAT; 2 days ago
+TriggeredBy: ● snapd.socket
+   Main PID: 14810 (snapd)
+      Tasks: 10 (limit: 9443)
+     Memory: 39.2M
+        CPU: 16.224s
+     CGroup: /system.slice/snapd.service
+             └─14810 /snap/snapd/current/usr/lib/snapd/snapd
+
+Mar 30 13:38:38 OLUWATOBI-PC snapd[14810]: daemon.go:370: adjusting startup timeout by 45s (pessimistic estimate of 30s plus 5s per snap)
+Mar 30 13:38:38 OLUWATOBI-PC snapd[14810]: backends.go:70: AppArmor status: apparmor not enabled
+Mar 30 13:38:39 OLUWATOBI-PC snapd[14810]: standby.go:95: will consider standby after: 5s
+Mar 30 13:38:39 OLUWATOBI-PC systemd[1]: Started Snap Daemon.
+Mar 30 13:38:40 OLUWATOBI-PC snapd[14810]: snapmgr.go:1659: performing periodic snap downloads cache cleanup
+Mar 30 13:38:40 OLUWATOBI-PC snapd[14810]: cache.go:243: removed 0 entries/    0 from downloads cache
+Mar 30 13:38:41 OLUWATOBI-PC snapd[14810]: storehelpers.go:916: cannot refresh snap "snapd": snap has no updates available
+Mar 30 22:31:38 OLUWATOBI-PC snapd[14810]: storehelpers.go:916: cannot refresh: snap has no updates available: "core22", "snapd", "tree"
+Mar 31 22:32:40 OLUWATOBI-PC snapd[14810]: storehelpers.go:916: cannot refresh: snap has no updates available: "core22", "snapd", "tree"
+Apr 01 14:12:35 OLUWATOBI-PC snapd[14810]: storehelpers.go:916: cannot refresh: snap has no updates available: "core22", "snapd", "tree"
+● snapd.service - Snap Daemon
+     Loaded: loaded (/lib/systemd/system/snapd.service; enabled; vendor preset: enabled)
+     Active: active (running) since Mon 2026-03-30 13:38:39 WAT; 2 days ago
+TriggeredBy: ● snapd.socket
+   Main PID: 14810 (snapd)
+      Tasks: 10 (limit: 9443)
+     Memory: 39.2M
+        CPU: 16.265s
+     CGroup: /system.slice/snapd.service
+             └─14810 /snap/snapd/current/usr/lib/snapd/snapd
+
+Mar 30 13:38:38 OLUWATOBI-PC snapd[14810]: daemon.go:370: adjusting startup timeout by 45s (pessimistic estimate of 30s plus 5s per snap)
+Mar 30 13:38:38 OLUWATOBI-PC snapd[14810]: backends.go:70: AppArmor status: apparmor not enabled
+Mar 30 13:38:39 OLUWATOBI-PC snapd[14810]: standby.go:95: will consider standby after: 5s
+Mar 30 13:38:39 OLUWATOBI-PC systemd[1]: Started Snap Daemon.
+Mar 30 13:38:40 OLUWATOBI-PC snapd[14810]: snapmgr.go:1659: performing periodic snap downloads cache cleanup
+Mar 30 13:38:40 OLUWATOBI-PC snapd[14810]: cache.go:243: removed 0 entries/    0 from downloads cache
+Mar 30 13:38:41 OLUWATOBI-PC snapd[14810]: storehelpers.go:916: cannot refresh snap "snapd": snap has no updates available
+Mar 30 22:31:38 OLUWATOBI-PC snapd[14810]: storehelpers.go:916: cannot refresh: snap has no updates available: "core22", "snapd", "tree"
+Mar 31 22:32:40 OLUWATOBI-PC snapd[14810]: storehelpers.go:916: cannot refresh: snap has no updates available: "core22", "snapd", "tree"
+Apr 01 14:12:35 OLUWATOBI-PC snapd[14810]: storehelpers.go:916: cannot refresh: snap has no updates available: "core22", "snapd", "tree"
+snapd.service is already running. No action required...
+○ snapd.service - Snap Daemon
+     Loaded: loaded (/lib/systemd/system/snapd.service; enabled; vendor preset: enabled)
+     Active: inactive (dead) since Wed 2026-04-01 20:47:18 WAT; 23s ago
+TriggeredBy: ● snapd.socket
+    Process: 14810 ExecStart=/usr/lib/snapd/snapd (code=exited, status=0/SUCCESS)
+   Main PID: 14810 (code=exited, status=0/SUCCESS)
+        CPU: 16.331s
+
+Mar 30 22:31:38 OLUWATOBI-PC snapd[14810]: storehelpers.go:916: cannot refresh: snap has no updates available: "core22", "snapd", "tree"
+Mar 31 22:32:40 OLUWATOBI-PC snapd[14810]: storehelpers.go:916: cannot refresh: snap has no updates available: "core22", "snapd", "tree"
+Apr 01 14:12:35 OLUWATOBI-PC snapd[14810]: storehelpers.go:916: cannot refresh: snap has no updates available: "core22", "snapd", "tree"
+Apr 01 20:47:15 OLUWATOBI-PC snapd[14810]: main.go:168: Exiting on terminated signal.
+Apr 01 20:47:15 OLUWATOBI-PC systemd[1]: Stopping Snap Daemon...
+Apr 01 20:47:18 OLUWATOBI-PC snapd[14810]: standby.go:121: standby monitoring stop requested
+Apr 01 20:47:18 OLUWATOBI-PC snapd[14810]: overlord.go:543: Released state lock file
+Apr 01 20:47:18 OLUWATOBI-PC systemd[1]: snapd.service: Deactivated successfully.
+Apr 01 20:47:18 OLUWATOBI-PC systemd[1]: Stopped Snap Daemon.
+Apr 01 20:47:18 OLUWATOBI-PC systemd[1]: snapd.service: Consumed 16.331s CPU time.
+snapd.service is starting now...
+○ snapd.service - Snap Daemon
+     Loaded: loaded (/lib/systemd/system/snapd.service; enabled; vendor preset: enabled)
+     Active: inactive (dead) since Wed 2026-04-01 20:50:39 WAT; 19s ago
+TriggeredBy: ● snapd.socket
+    Process: 19417 ExecStart=/usr/lib/snapd/snapd (code=exited, status=0/SUCCESS)
+   Main PID: 19417 (code=exited, status=0/SUCCESS)
+        CPU: 1.613s
+
+Apr 01 20:47:55 OLUWATOBI-PC snapd[19417]: snapmgr.go:1659: performing periodic snap downloads cache cleanup
+Apr 01 20:47:55 OLUWATOBI-PC snapd[19417]: cache.go:243: removed 0 entries/    0 from downloads cache
+Apr 01 20:47:55 OLUWATOBI-PC snapd[19417]: stateengine.go:161: state ensure error: decode new commands catalog: context deadline exceeded (Client.Timeout or context cancellation while reading body)
+Apr 01 20:50:36 OLUWATOBI-PC systemd[1]: Stopping Snap Daemon...
+Apr 01 20:50:36 OLUWATOBI-PC snapd[19417]: main.go:168: Exiting on terminated signal.
+Apr 01 20:50:39 OLUWATOBI-PC snapd[19417]: standby.go:121: standby monitoring stop requested
+Apr 01 20:50:39 OLUWATOBI-PC snapd[19417]: overlord.go:543: Released state lock file
+Apr 01 20:50:39 OLUWATOBI-PC systemd[1]: snapd.service: Deactivated successfully.
+Apr 01 20:50:39 OLUWATOBI-PC systemd[1]: Stopped Snap Daemon.
+Apr 01 20:50:39 OLUWATOBI-PC systemd[1]: snapd.service: Consumed 1.613s CPU time.
+○ snapd.service - Snap Daemon
+     Loaded: loaded (/lib/systemd/system/snapd.service; enabled; vendor preset: enabled)
+     Active: inactive (dead) since Wed 2026-04-01 20:50:39 WAT; 1min 11s ago
+TriggeredBy: ● snapd.socket
+    Process: 19417 ExecStart=/usr/lib/snapd/snapd (code=exited, status=0/SUCCESS)
+   Main PID: 19417 (code=exited, status=0/SUCCESS)
+        CPU: 1.613s
+
+Apr 01 20:47:55 OLUWATOBI-PC snapd[19417]: snapmgr.go:1659: performing periodic snap downloads cache cleanup
+Apr 01 20:47:55 OLUWATOBI-PC snapd[19417]: cache.go:243: removed 0 entries/    0 from downloads cache
+Apr 01 20:47:55 OLUWATOBI-PC snapd[19417]: stateengine.go:161: state ensure error: decode new commands catalog: context deadline exceeded (Client.Timeout or context cancellation while reading body)
+Apr 01 20:50:36 OLUWATOBI-PC systemd[1]: Stopping Snap Daemon...
+Apr 01 20:50:36 OLUWATOBI-PC snapd[19417]: main.go:168: Exiting on terminated signal.
+Apr 01 20:50:39 OLUWATOBI-PC snapd[19417]: standby.go:121: standby monitoring stop requested
+Apr 01 20:50:39 OLUWATOBI-PC snapd[19417]: overlord.go:543: Released state lock file
+Apr 01 20:50:39 OLUWATOBI-PC systemd[1]: snapd.service: Deactivated successfully.
+Apr 01 20:50:39 OLUWATOBI-PC systemd[1]: Stopped Snap Daemon.
+Apr 01 20:50:39 OLUWATOBI-PC systemd[1]: snapd.service: Consumed 1.613s CPU time.
+○ snapd.service - Snap Daemon
+     Loaded: loaded (/lib/systemd/system/snapd.service; enabled; vendor preset: enabled)
+     Active: inactive (dead) since Wed 2026-04-01 20:50:39 WAT; 4min 28s ago
+TriggeredBy: ● snapd.socket
+    Process: 19417 ExecStart=/usr/lib/snapd/snapd (code=exited, status=0/SUCCESS)
+   Main PID: 19417 (code=exited, status=0/SUCCESS)
+        CPU: 1.613s
+
+Apr 01 20:47:55 OLUWATOBI-PC snapd[19417]: snapmgr.go:1659: performing periodic snap downloads cache cleanup
+Apr 01 20:47:55 OLUWATOBI-PC snapd[19417]: cache.go:243: removed 0 entries/    0 from downloads cache
+Apr 01 20:47:55 OLUWATOBI-PC snapd[19417]: stateengine.go:161: state ensure error: decode new commands catalog: context deadline exceeded (Client.Timeout or context cancellation while reading body)
+Apr 01 20:50:36 OLUWATOBI-PC systemd[1]: Stopping Snap Daemon...
+Apr 01 20:50:36 OLUWATOBI-PC snapd[19417]: main.go:168: Exiting on terminated signal.
+Apr 01 20:50:39 OLUWATOBI-PC snapd[19417]: standby.go:121: standby monitoring stop requested
+Apr 01 20:50:39 OLUWATOBI-PC snapd[19417]: overlord.go:543: Released state lock file
+Apr 01 20:50:39 OLUWATOBI-PC systemd[1]: snapd.service: Deactivated successfully.
+Apr 01 20:50:39 OLUWATOBI-PC systemd[1]: Stopped Snap Daemon.
+Apr 01 20:50:39 OLUWATOBI-PC systemd[1]: snapd.service: Consumed 1.613s CPU time.
+snapd.service is starting now...
+● snapd.service - Snap Daemon
+     Loaded: loaded (/lib/systemd/system/snapd.service; enabled; vendor preset: enabled)
+     Active: active (running) since Wed 2026-04-01 20:55:09 WAT; 34ms ago
+TriggeredBy: ● snapd.socket
+   Main PID: 19580 (snapd)
+      Tasks: 8 (limit: 9443)
+     Memory: 41.3M
+        CPU: 254ms
+     CGroup: /system.slice/snapd.service
+             └─19580 /snap/snapd/current/usr/lib/snapd/snapd
+
+Apr 01 20:55:08 OLUWATOBI-PC systemd[1]: Starting Snap Daemon...
+Apr 01 20:55:09 OLUWATOBI-PC snapd[19580]: overlord.go:294: Acquiring state lock file
+Apr 01 20:55:09 OLUWATOBI-PC snapd[19580]: overlord.go:299: Acquired state lock file
+Apr 01 20:55:09 OLUWATOBI-PC snapd[19580]: daemon.go:276: started snapd/2.74.1 (series 16; classic; devmode; wsl) ubuntu/22.04 (amd64) linux/6.6.87.2-microsoft-standa.
+Apr 01 20:55:09 OLUWATOBI-PC snapd[19580]: daemon.go:370: adjusting startup timeout by 45s (pessimistic estimate of 30s plus 5s per snap)
+Apr 01 20:55:09 OLUWATOBI-PC snapd[19580]: backends.go:70: AppArmor status: apparmor not enabled
+Apr 01 20:55:09 OLUWATOBI-PC snapd[19580]: standby.go:95: will consider standby after: 5s
+Apr 01 20:55:09 OLUWATOBI-PC systemd[1]: Started Snap Daemon.
+"snapd.service" "ssh" is starting now...
